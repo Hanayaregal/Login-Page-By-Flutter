@@ -10,15 +10,21 @@ Splash screen with background image and animated diagonal text.
 
 
 
+
+
 Login page: gradient background, username & password (required), password show/hide, red login button.
 
 <img width="1080" height="2340" alt="login2" src="https://github.com/user-attachments/assets/762a6193-a8ba-4a8e-b4f3-517819e05433" />
 
 
 
+
+
 Home page: displays image and welcome message.
 
 <img width="1080" height="2340" alt="login3" src="https://github.com/user-attachments/assets/085bd58a-864c-459c-9c2c-b7364ffed777" />
+
+
 
 
 Smooth navigation: Splash → Login → Home.
