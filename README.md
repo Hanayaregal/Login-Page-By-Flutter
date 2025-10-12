@@ -1,23 +1,31 @@
 🧩 Login Page — Flutter App
 
+
 A simple and elegant Flutter login page UI built for Android, iOS, and web.
+
 This project demonstrates basic authentication screen design with modern Flutter widgets and layout principles.
 
 🚀 Getting Started
-1️⃣ Clone the repository
+
+1️ Clone the repository
+
 git clone https://github.com/yourusername/login_page.git
+
 cd login_page
 
 
-2️⃣ Install dependencies
+2️ Install dependencies
+
 flutter pub get
 
 
-3️⃣ Run the app
+3️ Run the app
+
 flutter run
 
 
 🧱 Features
+
 🕐 Splash Screen — Displays app logo and loads initial setup.
 
 
@@ -41,12 +49,16 @@ flutter run
 
 
 🛠️ Built With
+
 Flutter SDK
+
 Dart
+
 (Optional) Firebase Authentication or local validation logic
 
 
 📁 Project Structure
+
 lib/
 │
 ├── main.dart          # Entry point of the app
@@ -55,14 +67,21 @@ lib/
 
 
 📘 Resources
+
 If you're new to Flutter, check these:
+
 Write your first Flutter app
+
 Flutter Cookbook
+
 Flutter Documentation
 
 
 🧑‍💻 Author
+
 Hana Yaregal
+
 Software Engineering Student — Mekdela Amba University
+
 Passionate about Flutter, Java, and full-stack app development
 
