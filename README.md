@@ -5,6 +5,8 @@ A simple and elegant Flutter login page UI built for Android, iOS, and web.
 
 This project demonstrates basic authentication screen design with modern Flutter widgets and layout principles.
 
+
+
 🚀 Getting Started
 
 1️ Clone the repository
@@ -22,6 +24,7 @@ flutter pub get
 3️ Run the app
 
 flutter run
+
 
 
 🧱 Features
@@ -57,6 +60,7 @@ Dart
 (Optional) Firebase Authentication or local validation logic
 
 
+
 📁 Project Structure
 
 lib/
@@ -64,6 +68,7 @@ lib/
 ├── main.dart          # Entry point of the app
 ├── login_page.dart    # UI for login screen
 └── widgets/           # (optional) Custom widgets
+
 
 
 📘 Resources
@@ -75,6 +80,7 @@ Write your first Flutter app
 Flutter Cookbook
 
 Flutter Documentation
+
 
 
 🧑‍💻 Author
